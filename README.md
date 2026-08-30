@@ -1,2 +1,2 @@
-# Computational-Chemistry-Projects-and-Certifications
-This repository contains the projects the computational chemistry projects I have done. This showcases my experience in computational chemistry, scientific programming and machine learning for chemical and material science. This repository also has my certifications of online courses included.
+# Computational Materials Science Project
+This repository contains my undergraduate capstone project in computational Materials chemistry. This showcases my experience in computational chemistry, scientific programming, and machine learning in materials science. This repository has the code for the project.
